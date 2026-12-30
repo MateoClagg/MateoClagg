@@ -1,20 +1,68 @@
-# Mateo Clagg
+<p><img src="assets/header.svg" alt="Mateo Clagg. Data and ML systems for perception." width="100%"></p>
 
-I work on the data systems behind agricultural computer vision at CNH. My focus is on how images become searchable features, how teams evaluate models, and how quickly a perception system can turn a camera frame into a decision.
+<p align="center">
+  <a href="https://www.linkedin.com/in/mateo-clagg"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:mateo.clagg@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/AWS_Certified-Data_Engineer_Associate-232F3E?style=for-the-badge&labelColor=FF9900" alt="AWS Certified Data Engineer Associate">
+</p>
 
-I'm finishing a B.S. in Data Science & Engineering at South Dakota Mines in May 2027, with a minor in Computational Statistics. For senior design, I'm working on camera-based sampling targets for an automated grain probe.
+### 👋 About me
 
-## Selected projects
+- 🚜 Interned on **CNH's Perception R&D team** in 2026. I deployed the Qdrant vector database that replaced OpenSearch for image and object-detection embeddings, and traced a production latency regression to page-cache eviction under Kubernetes memory limits.
+- 🎓 Finishing a **B.S. in Data Science & Engineering** at South Dakota Mines (May 2027), with a minor in Computational Statistics
+- 📄 Co-authored a soil moisture forecasting paper accepted to **IEEE CCWC 2027**
+- 🔭 Building camera-based sampling targets for an automated grain probe on ROS 2 (senior capstone)
+- 🌱 Learning Rust, and how to shrink video models without losing motion information
+- 💬 Ask me about vector search, data pipelines, or why a query got slow after a migration
 
-| Question | Project |
-| --- | --- |
-| What can a model lose while keeping 99.75% of the variance? | [Machine learning from scratch](https://github.com/MateoClagg/ml-from-scratch) · NumPy implementations, numerical checks and held-out comparisons |
-| How much image information does a digit classifier need? | [Digit Subspace](https://github.com/MateoClagg/digit-subspace) · Five PCA feature budgets and an offline browser demo |
-| Can a short history recover the phase of a signal? | [Delay DMD](https://github.com/MateoClagg/delay-dmd) · Forecasting noisy oscillations from a single sensor |
-| How can network traffic be scored across workers? | [Distributed Anomaly Detection](https://github.com/MateoClagg/Distributed-Anomaly-Detection) · TCP coordination and distributed classification |
+### 🛠️ Tools
 
-## What I'm exploring
+**Languages** &nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4B5563?style=flat-square)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-My next question is how to make video models smaller without losing motion information. In a 3D CNN I trained for action recognition, one dense layer accounts for 99% of the parameters. I want to compare that head with global pooling and measure accuracy, peak memory and latency on the same hardware.
+**Data** &nbsp;
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Polars](https://img.shields.io/badge/Polars-0075FF?style=flat-square&logo=polars&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square)
 
-I also co-authored a paper on soil moisture forecasting accepted to IEEE CCWC 2027.
+**ML** &nbsp;
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Infrastructure** &nbsp;
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### 🔬 Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MateoClagg/ml-from-scratch"><img src="https://raw.githubusercontent.com/MateoClagg/ml-from-scratch/main/projection.png" alt="PCA scores 48.5% and LDA scores 100% on the same 200 test samples"></a>
+      <br><b><a href="https://github.com/MateoClagg/ml-from-scratch">Machine learning from scratch</a></b>
+      <br>Regression, trees, forests, PCA, LDA and Naive Bayes in NumPy, with classifiers checked against scikit-learn. Includes an image-based orientation estimator with 0.65° mean error on 64 test views.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MateoClagg/delay-dmd"><img src="https://raw.githubusercontent.com/MateoClagg/delay-dmd/main/forecast.png" alt="Rank 4 forecast matches the clean signal while rank 2 drifts"></a>
+      <br><b><a href="https://github.com/MateoClagg/delay-dmd">Delay DMD</a></b>
+      <br>Forecasts a noisy two-frequency signal from one sensor. A 32-reading history cuts RMSE from 0.770 to 0.013.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b><a href="https://github.com/MateoClagg/digit-subspace">Digit Subspace</a></b>
+      <br>How far can image features shrink before accuracy drops? 32 of 64 PCA components matched the full set at 94.7%. Runs offline in the browser.
+    </td>
+    <td valign="top">
+      <b><a href="https://github.com/MateoClagg/production-planning-optimization">Production planning optimization</a></b>
+      <br>Mixed-integer model of production, shipping and cash flow in Pyomo. Opening a third location lowers final net worth by $64,294.
+    </td>
+  </tr>
+</table>
