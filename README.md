@@ -51,8 +51,8 @@
       <br>Five original NumPy notebooks, from fitting a line to classifying reviews. I estimated a boat’s orientation from 17 PCA components with 0.65° mean error on 64 test views.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/MateoClagg/delay-dmd"><img src="https://raw.githubusercontent.com/MateoClagg/delay-dmd/main/figures/feedback.png" alt="Simulated populations with and without feedback control"></a>
-      <br><b><a href="https://github.com/MateoClagg/delay-dmd">Data-driven dynamics and control</a></b>
+      <a href="https://github.com/MateoClagg/data-driven-dynamics"><img src="https://raw.githubusercontent.com/MateoClagg/data-driven-dynamics/main/figures/feedback.png" alt="Simulated populations with and without feedback control"></a>
+      <br><b><a href="https://github.com/MateoClagg/data-driven-dynamics">Data-driven dynamics and control</a></b>
       <br>I recovered predator–prey equations from two time series and designed a feedback controller. Includes my work on POD, DMD and Koopman models.
     </td>
   </tr>
