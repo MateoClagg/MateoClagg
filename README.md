@@ -8,12 +8,12 @@
 
 ### 👋 About me
 
-- 🚜 Interned on **CNH's Perception R&D team** in 2026. I deployed the Qdrant vector database that replaced OpenSearch for image and object-detection embeddings, and traced a production latency regression to page-cache eviction under Kubernetes memory limits.
+- 🚜 Data Engineer Intern on **CNH's Perception R&D team**, starting full time in May 2027. I own vector search for image and object embeddings and build PyTorch feature extraction pipelines.
 - 🎓 Finishing a **B.S. in Data Science & Engineering** at South Dakota Mines (May 2027), with a minor in Computational Statistics
 - 📄 Co-authored a soil moisture forecasting paper accepted to **IEEE CCWC 2027**
 - 🔭 Building camera-based sampling targets for an automated grain probe on ROS 2 (senior capstone)
-- 🌱 Learning Rust, and how to shrink video models without losing motion information
-- 💬 Ask me about vector search, data pipelines, or why a query got slow after a migration
+- 🌱 Learning C and operating systems to understand memory from the ground up. I'm writing an arena allocator now.
+- 💬 Ask me about vector search, feature extraction or data pipelines
 
 ### 🛠️ Tools
 
@@ -30,6 +30,7 @@
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square)
 
 **ML** &nbsp;
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
