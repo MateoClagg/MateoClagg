@@ -46,14 +46,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/MateoClagg/ml-from-scratch"><img src="https://raw.githubusercontent.com/MateoClagg/ml-from-scratch/main/projection.png" alt="PCA scores 48.5% and LDA scores 100% on the same 200 test samples"></a>
+      <a href="https://github.com/MateoClagg/ml-from-scratch"><img src="https://raw.githubusercontent.com/MateoClagg/ml-from-scratch/main/figures/regression.png" alt="Gradient descent and analytic fits for critic and audience scores"></a>
       <br><b><a href="https://github.com/MateoClagg/ml-from-scratch">Machine learning from scratch</a></b>
-      <br>Regression, trees, forests, PCA, LDA and Naive Bayes in NumPy, with classifiers checked against scikit-learn. Includes an image-based orientation estimator with 0.65° mean error on 64 test views.
+      <br>Five original NumPy notebooks, from fitting a line to classifying reviews. I estimated a boat’s orientation from 17 PCA components with 0.65° mean error on 64 test views.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/MateoClagg/delay-dmd"><img src="https://raw.githubusercontent.com/MateoClagg/delay-dmd/main/forecast.png" alt="Rank 4 forecast matches the clean signal while rank 2 drifts"></a>
-      <br><b><a href="https://github.com/MateoClagg/delay-dmd">Delay DMD</a></b>
-      <br>Forecasts a noisy two-frequency signal from one sensor. A 32-reading history cuts RMSE from 0.770 to 0.013.
+      <a href="https://github.com/MateoClagg/delay-dmd"><img src="https://raw.githubusercontent.com/MateoClagg/delay-dmd/main/figures/feedback.png" alt="Simulated populations with and without feedback control"></a>
+      <br><b><a href="https://github.com/MateoClagg/delay-dmd">Data-driven dynamics and control</a></b>
+      <br>I recovered predator–prey equations from two time series and designed a feedback controller. Includes my work on POD, DMD and Koopman models.
     </td>
   </tr>
   <tr>
